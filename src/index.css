@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oxanium:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --background: 222 56% 5%;
+  --foreground: 192 100% 98%;
+  --card: 220 54% 9%;
+  --card-foreground: 192 100% 98%;
+  --popover: 220 54% 9%;
+  --popover-foreground: 192 100% 98%;
+  --primary: 35 100% 58%;
+  --primary-foreground: 220 80% 6%;
+  --secondary: 218 58% 15%;
+  --secondary-foreground: 192 100% 98%;
+  --muted: 219 36% 18%;
+  --muted-foreground: 218 15% 72%;
+  --accent: 192 86% 51%;
+  --accent-foreground: 220 80% 6%;
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 198 65% 24%;
+  --input: 219 36% 18%;
+  --ring: 190 96% 61%;
+  --radius: 0.75rem;
+  --brand-black: #04070c;
+  --brand-navy: #081126;
+  --brand-cyan: #2ddcff;
+  --brand-cyan-soft: #9bf3ff;
+  --brand-orange: #ffa62b;
+  --brand-orange-soft: #ffd166;
+  --brand-gray: #93a4bc;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+  background:
+    radial-gradient(circle at top, rgba(45, 220, 255, 0.18), transparent 28%),
+    radial-gradient(circle at 78% 14%, rgba(255, 166, 43, 0.14), transparent 18%),
+    linear-gradient(180deg, #04070c 0%, #07101e 42%, #04070c 100%);
+  color: hsl(var(--foreground));
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.font-display {
+  font-family: 'Oxanium', sans-serif;
+}
+
+::selection {
+  background: rgba(45, 220, 255, 0.22);
+  color: #f5feff;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #07101e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #2ddcff, #ffa62b);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #62e7ff, #ffc04d);
+}
+
+.brand-grid {
+  background-image:
+    linear-gradient(rgba(45, 220, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(45, 220, 255, 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.85) 18%, rgba(0, 0, 0, 0.95) 82%, transparent);
+}
+
+.brand-panel {
+  background:
+    linear-gradient(180deg, rgba(11, 23, 46, 0.92), rgba(6, 13, 28, 0.96)),
+    radial-gradient(circle at top, rgba(45, 220, 255, 0.08), transparent 48%);
+  border: 1px solid rgba(45, 220, 255, 0.2);
+  box-shadow:
+    inset 0 1px 0 rgba(155, 243, 255, 0.12),
+    0 24px 80px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(18px);
+}
+
+.brand-section {
+  position: relative;
+  isolation: isolate;
+}
+
+.brand-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 10% 10%, rgba(45, 220, 255, 0.09), transparent 26%);
+  opacity: 0.9;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.brand-kicker {
+  color: var(--brand-orange);
+  font-family: 'Oxanium', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.brand-heading {
+  color: #f3feff;
+  letter-spacing: -0.04em;
+}
+
+.brand-copy {
+  color: #b5c5d8;
+}
+
+.brand-outline {
+  border: 1px solid rgba(45, 220, 255, 0.2);
+}
